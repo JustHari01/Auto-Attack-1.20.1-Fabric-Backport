@@ -1,0 +1,4 @@
+Auto Attack by John Adept. MIT as declared in gradle.properties and released Fabric metadata.
+Source https://github.com/JohannesGoodbye/Auto-Attack/tree/b7994571bab0b0da620df74d9a7920b090e89c1f
+The upstream branch contains no standalone license file. This distribution includes the standard MIT text with attribution to the upstream author.
+Unofficial backport by JustHari01. Changes include Java 17 and Fabric 1.20.1 support, Cloth Config integration, direct Fabric bindings, config reload safeguards, a padded icon and headless tests.
